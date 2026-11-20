@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ h1 {
+    color: red;
+ }
+
+ h1 {
+    color: darkblue;
+    background-color: beige;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: darkgreen;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+p {
+    
+    font-size: 16px;
+    background-color: rgb(127, 142, 255);
+    margin: 10px 0;
+}
+
+ .demo {
+    color: green;
+    font-weight: bold;
+    background-color: lightgreen;
+    padding: 8px;
+}
+.demo1 {
+    color: orange;
+    font-weight: bold;
+    background-color: blueviolet;
+    padding: 8px;
+}
+
+ h3, button, a {
+    font-family: Arial;
+    color: purple;
+ }
+ .container p {
+    color: red;
+    background-color: lightyellow;
+    padding: 8px;
+}
+.container > p {
+    color: blue;
+    font-weight: bold;
+}
+h3 + p {
+    color: red;
+    font-weight: bold;
+}
+h3 ~ p {
+    background-color: lightgoldenrodyellow;
+}
+input[type="text"] {
+    background-color: lightyellow;
+    padding: 8px;
+}
+input[type="password"] {
+    background-color: lightblue;
+    padding: 8px;
+}
+input[type="email"] {
+    background-color: lightgreen;
+    padding: 8px;
+}
+button:hover {
+    background-color: orange;
+    color: white;
+}
+button:active {
+    background-color: red;
+}
+input:focus {
+    outline: 2px solid blue;
+    background-color: lightyellow;
+}
+li:first-child {
+    color: red;
+    font-weight: bold;
+}
+li:last-child {
+    color: blue;
+}
+li:nth-child(2) {
+    color: lightgreen;
+}
+input:checked {
+    accent-color: green;
+}
+input:disabled {
+    background-color: gray;
+    color: white;
+}
+input:not([type="checkbox"]) {
+    border-radius: 4px;
+}
+.pseudo::first-letter {
+    font-size: 30px;
+    color: red;
+    font-weight: bold;
+}
+.pseudo::first-line {
+    color: blue;
+}
+p {
+    color: blue;
+}
+.text {
+    color: green;
+}
+#para {
+    color: red;
+}
